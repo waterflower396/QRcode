@@ -1,0 +1,57 @@
+.attribution { 
+     font-size: 16px;
+     text-align: center;
+    margin-top: auto;
+    width:100%;
+    padding: 1rem 0;
+    
+ }
+
+ 
+.attribution a { color: hsl(228, 45%, 44%); }
+
+
+.body{
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;      
+    margin: 0;              
+
+}
+
+.qrcard img{ 
+    display: block;
+    margin: 0 auto; 
+    width:100%;
+    height:auto;
+    border-radius: 15px;
+}
+
+
+.qrcard{
+    
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px 16px 24px;
+    border-radius: 15px;
+    max-width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family:'Outfit', sans-serif;
+}
+
+
+.qrcard h1 {
+  font-size: 1.2rem;
+  color: hsl(218, 44%, 22%);
+  margin: 16px 0 12px;
+}
+
+.qrcard p {
+  font-size: 0.9rem;
+  color: hsl(220, 15%, 55%);
+  line-height: 1.4;
+  padding: 0 10px;
+}
