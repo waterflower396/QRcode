@@ -32,7 +32,7 @@
 
 
 .qrcard{
-    
+    margin: auto;
     background-color: hsl(0, 0%, 100%);
     padding: 16px 16px 24px;
     border-radius: 15px;
